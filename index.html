@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LES PREMIUM BABER SHOP | Premium Grooming</title>
+
+<style>
+:root {
+    --gold: #d4af37;
+    --dark: #090909;
+    --card: #151515;
+    --white: #ffffff;
+    --grey: #aaaaaa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--dark);
+    color: var(--white);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.gold {
+    color: var(--gold);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.section-title p {
+    color: var(--grey);
+}
+
+/* NAVIGATION */
+
+header {
+    background: rgba(0,0,0,0.96);
+    border-bottom: 1px solid #292929;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 26px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.78), rgba(0,0,0,0.85)),
+    url("images/barber-background.jpeg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: auto;
+    padding: 80px 15px;
+}
+
+.hero small {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 68px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero p {
+    color: #cccccc;
+    max-width: 600px;
+    margin: auto auto 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--gold);
+    color: #080808;
+    padding: 14px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    border: 1px solid var(--gold);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: transparent;
+    color: var(--gold);
+}
+
+/* ABOUT */
+
+.about {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+    color: var(--grey);
+}
+
+/* SERVICES */
+
+.services {
+    padding: 80px 0;
+    background: #101010;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.service-card {
+    background: var(--card);
+    border: 1px solid #292929;
+    border-radius: 10px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+}
+
+.service-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 28px;
+    color: var(--gold);
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* BOOKING */
+
+.booking {
+    padding: 80px 0;
+}
+
+.booking-wrapper {
+    max-width: 700px;
+    margin: auto;
+    background: var(--card);
+    padding: 35px;
+    border: 1px solid #333;
+    border-radius: 12px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 14px;
+    background: #090909;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 5px;
+    outline: none;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--gold);
+}
+
+.form-group option {
+    background: #111;
+}
+
+.booking-summary {
+    background: #202020;
+    padding: 18px;
+    border-left: 3px solid var(--gold);
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+.booking-summary p {
+    margin: 5px 0;
+}
+
+.total-price {
+    color: var(--gold);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.booking-btn {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    background: var(--gold);
+    color: #000;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.booking-btn:hover {
+    background: #f0cb4d;
+}
+
+.note {
+    color: var(--grey);
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+/* GALLERY */
+
+.gallery {
+    padding: 80px 0;
+    background: #101010;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    height: 270px;
+    background: #222;
+    border-radius: 9px;
+    overflow: hidden;
+    border: 1px solid #333;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+/* REVIEWS */
+
+.reviews {
+    padding: 80px 0;
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.review-card {
+    background: var(--card);
+    padding: 25px;
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+.stars {
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.review-card p {
+    color: #ccc;
+    font-style: italic;
+}
+
+.review-card h4 {
+    margin-top: 15px;
+    color: var(--gold);
+}
+
+/* CONTACT */
+
+.contact {
+    padding: 80px 0;
+    background: #101010;
+    text-align: center;
+}
+
+.contact-info {
+    max-width: 650px;
+    margin: auto;
+}
+
+.contact-info p {
+    margin: 15px 0;
+    color: #ccc;
+}
+
+.contact-info strong {
+    color: var(--gold);
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.map-btn {
+    border: 1px solid var(--gold);
+    padding: 14px 25px;
+    border-radius: 5px;
+    color: var(--gold);
+}
+
+.map-btn:hover {
+    background: var(--gold);
+    color: black;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    border-top: 1px solid #292929;
+    color: #888;
+    font-size: 13px;
+}
+
+footer span {
+    color: var(--gold);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media(max-width: 768px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #090909;
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+        border-bottom: 1px solid #333;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .booking-wrapper {
+        padding: 22px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            LES <span>PREMIUM</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Haircuts</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <small>WELCOME TO LES PREMIUM</small>
+
+        <h1>
+            LOOK SHARP.<br>
+            FEEL <span class="gold">PREMIUM.</span>
+        </h1>
+
+        <p>
+            Your style deserves the best.
+            Experience professional grooming,
+            fresh fades and premium barber services.
+        </p>
+
+        <a href="#booking" class="btn">
+            BOOK YOUR APPOINTMENT
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about container" id="about">
+
+    <div class="section-title">
+        <h2>ABOUT <span class="gold">US</span></h2>
+        <p>More than just a haircut. It's a statement.</p>
+    </div>
+
+    <div class="about-content">
+
+        <p>
+            Welcome to LES PREMIUM BABER SHOP,
+            where style meets confidence.
+
+            We are dedicated to giving every client
+            a clean, professional and stylish haircut.
+
+            Whether you want a fresh fade, a bald cut
+            or a new look with colour, we've got you covered.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>OUR <span class="gold">HAIRCUTS</span></h2>
+            <p>Choose your style. Leave looking fresh.</p>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <div class="service-icon">💈</div>
+                <h3>Bald and Brush</h3>
+                <p>A clean and classic look.</p>
+                <div class="price">R50</div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">✂️</div>
+                <h3>Fade Cut</h3>
+                <p>Sharp fades with a clean finish.</p>
+                <div class="price">R120</div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🔥</div>
+                <h3>Fade Cut with Dye</h3>
+                <p>Fresh fade with added colour.</p>
+                <div class="price">R170</div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BOOKING -->
+
+<section class="booking" id="booking">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>BOOK AN <span class="gold">APPOINTMENT</span></h2>
+            <p>Choose your haircut and preferred time.</p>
+        </div>
+
+        <div class="booking-wrapper">
+
+            <form id="bookingForm">
+
+                <div class="form-group">
+                    <label for="customerName">Your Full Name</label>
+
+                    <input
+                        type="text"
+                        id="customerName"
+                        placeholder="Enter your name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="haircut">Select Your Haircut</label>
+
+                    <select id="haircut" required>
+                        <option value="">Choose a haircut</option>
+
+                        <option value="Bald and Brush" data-price="50">
+                            Bald and Brush - R50
+                        </option>
+
+                        <option value="Fade Cut" data-price="120">
+                            Fade Cut - R120
+                        </option>
+
+                        <option value="Fade Cut with Dye" data-price="170">
+                            Fade Cut with Dye - R170
+                        </option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingDate">Choose Your Date</label>
+
+                    <input
+                        type="date"
+                        id="bookingDate"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="bookingTime">Choose Your Time</label>
+
+                    <select id="bookingTime" required>
+                        <option value="">Select a date first</option>
+                    </select>
+                </div>
+
+                <div class="booking-summary">
+
+                    <p>
+                        Customer:
+                        <span id="summaryName">Not entered</span>
+                    </p>
+
+                    <p>
+                        Haircut:
+                        <span id="summaryHaircut">Not selected</span>
+                    </p>
+
+                    <p>
+                        Date:
+                        <span id="summaryDate">Not selected</span>
+                    </p>
+
+                    <p>
+                        Time:
+                        <span id="summaryTime">Not selected</span>
+                    </p>
+
+                    <p class="total-price">
+                        Total: R<span id="summaryPrice">0</span>
+                    </p>
+
+                </div>
+
+                <button type="submit" class="booking-btn">
+                    BOOK VIA WHATSAPP
+                </button>
+
+                <p class="note">
+                    Your appointment is not confirmed until the barber
+                    responds and confirms availability on WhatsApp.
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>OUR <span class="gold">GALLERY</span></h2>
+            <p>Fresh cuts. Clean finishes. Premium results.</p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img
+                    src="images/haircut1.jpeg"
+                    alt="Barber haircut one"
+                    loading="lazy"
+                >
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="images/haircut2.jpeg"
+                    alt="Barber haircut two"
+                    loading="lazy"
+                >
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="images/haircut3.jpeg"
+                    alt="Barber haircut three"
+                    loading="lazy"
+                >
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="images/haircut4.jpeg"
+                    alt="Barber haircut four"
+                    loading="lazy"
+                >
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section class="reviews" id="reviews">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>CLIENT <span class="gold">REVIEWS</span></h2>
+            <p>Your experience matters to us.</p>
+        </div>
+
+        <div class="review-grid">
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    Your feedback could appear here.
+                    We appreciate every customer.
+                </p>
+                <h4>Customer Reviews</h4>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    Had a great haircut?
+                    Share your experience with us.
+                </p>
+                <h4>Customer Reviews</h4>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    We value your support.
+                    Your feedback helps us improve.
+                </p>
+                <h4>Customer Reviews</h4>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>GET IN <span class="gold">TOUCH</span></h2>
+            <p>We are ready to give you a fresh look.</p>
+        </div>
+
+        <div class="contact-info">
+
+            <p>
+                <strong>Business:</strong>
+                LES PREMIUM BABER SHOP
+            </p>
+
+            <p>
+                <strong>WhatsApp:</strong>
+                071 496 1065
+            </p>
+
+            <p>
+                <strong>Working Days:</strong>
+                Tuesday - Sunday
+            </p>
+
+            <p>
+                <strong>Opening Hours:</strong>
+                08:00 AM - 06:00 PM
+            </p>
+
+            <p>
+                <strong>Location:</strong>
+                1726 Kana St, Mahwelereng-A,
+                Mokopane, 0626
+            </p>
+
+            <div class="contact-buttons">
+
+                <a
+                    href="https://wa.me/27714961065"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn"
+                >
+                    WhatsApp Us
+                </a>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=1726+Kana+St+Mahwelereng-A+Mokopane+0626"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="map-btn"
+                >
+                    Find Us on Maps
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © <span id="year"></span>
+        <span>LES PREMIUM BABER SHOP</span>.
+        All Rights Reserved.
+    </p>
+
+    <p>Stay Fresh. Stay Premium. 💈</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// MOBILE MENU
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+    });
+});
+
+// FOOTER YEAR
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+// BOOKING ELEMENTS
+
+const nameInput = document.getElementById("customerName");
+const haircutInput = document.getElementById("haircut");
+const dateInput = document.getElementById("bookingDate");
+const timeInput = document.getElementById("bookingTime");
+
+// GET TODAY'S DATE IN LOCAL TIME
+
+function getLocalDate() {
+
+    const now = new Date();
+
+    const year = now.getFullYear();
+    const month = String(now.getMonth() + 1).padStart(2, "0");
+    const day = String(now.getDate()).padStart(2, "0");
+
+    return `${year}-${month}-${day}`;
+}
+
+dateInput.min = getLocalDate();
+
+// GENERATE AVAILABLE TIMES
+
+function generateTimeSlots() {
+
+    timeInput.innerHTML =
+        '<option value="">Choose a time</option>';
+
+    if (!dateInput.value) {
+        updateSummary();
+        return;
+    }
+
+    const selectedDate = new Date(
+        dateInput.value + "T00:00:00"
+    );
+
+    const day = selectedDate.getDay();
+
+    // Monday = 1. The barber is closed on Mondays.
+
+    if (day === 1) {
+
+        timeInput.innerHTML =
+            '<option value="">Closed on Mondays</option>';
+
+        updateSummary();
+        return;
+    }
+
+    // Prevent selecting a date in the past.
+
+    if (dateInput.value < getLocalDate()) {
+
+        timeInput.innerHTML =
+            '<option value="">Choose a future date</option>';
+
+        updateSummary();
+        return;
+    }
+
+    const now = new Date();
+
+    // Available appointments: 08:00 to 17:00.
+
+    for (let hour = 8; hour < 18; hour++) {
+
+        const slot = new Date(selectedDate);
+
+        slot.setHours(hour, 0, 0, 0);
+
+        // Do not offer past times today.
+
+        if (
+            dateInput.value === getLocalDate() &&
+            slot <= now
+        ) {
+            continue;
+        }
+
+        const start =
+            String(hour).padStart(2, "0") + ":00";
+
+        const end =
+            String(hour + 1).padStart(2, "0") + ":00";
+
+        const option = document.createElement("option");
+
+        option.value = start;
+        option.textContent = start + " - " + end;
+
+        timeInput.appendChild(option);
+    }
+
+    if (timeInput.options.length === 1) {
+
+        timeInput.innerHTML =
+            '<option value="">No available times today</option>';
+    }
+
+    updateSummary();
+}
+
+// UPDATE BOOKING SUMMARY
+
+function updateSummary() {
+
+    const selectedOption =
+        haircutInput.options[haircutInput.selectedIndex];
+
+    const price = selectedOption.dataset.price || "0";
+
+    document.getElementById("summaryName").textContent =
+        nameInput.value.trim() || "Not entered";
+
+    document.getElementById("summaryHaircut").textContent =
+        haircutInput.value || "Not selected";
+
+    document.getElementById("summaryDate").textContent =
+        dateInput.value || "Not selected";
+
+    document.getElementById("summaryTime").textContent =
+        timeInput.value || "Not selected";
+
+    document.getElementById("summaryPrice").textContent =
+        price;
+}
+
+// LISTEN FOR CHANGES
+
+nameInput.addEventListener("input", updateSummary);
+
+haircutInput.addEventListener("change", updateSummary);
+
+dateInput.addEventListener("change", () => {
+    generateTimeSlots();
+});
+
+timeInput.addEventListener("change", updateSummary);
+
+// SEND BOOKING TO WHATSAPP
+
+document.getElementById("bookingForm").addEventListener(
+    "submit",
+    function(event) {
+
+        event.preventDefault();
+
+        const customer = nameInput.value.trim();
+        const haircut = haircutInput.value;
+        const date = dateInput.value;
+        const time = timeInput.value;
+
+        const selectedOption =
+            haircutInput.options[haircutInput.selectedIndex];
+
+        const price = selectedOption.dataset.price;
+
+        if (!customer || !haircut || !date || !time) {
+
+            alert("Please complete all booking details.");
+            return;
+        }
+
+        // Check the date again before sending.
+
+        if (date < getLocalDate()) {
+
+            alert("Please choose a future date.");
+            return;
+        }
+
+        const chosenDate = new Date(date + "T00:00:00");
+
+        if (chosenDate.getDay() === 1) {
+
+            alert("Sorry, the barber is closed on Mondays.");
+            return;
+        }
+
+        // Check that the selected appointment time has not passed.
+
+        const appointmentDateTime = new Date(
+            date + "T" + time + ":00"
+        );
+
+        if (appointmentDateTime <= new Date()) {
+
+            alert("Please choose a future appointment time.");
+            return;
+        }
+
+        const endHour = String(
+            Number(time.slice(0, 2)) + 1
+        ).padStart(2, "0");
+
+        const endTime = endHour + ":00";
+
+        const message =
+`💈 LES PREMIUM BABER SHOP - BOOKING REQUEST
+
+Hello! I would like to book an appointment.
+
+👤 Customer Name: ${customer}
+
+✂️ Haircut: ${haircut}
+
+📅 Date: ${date}
+
+🕒 Time: ${time} - ${endTime}
+
+💰 Price: R${price}
+
+Please confirm if this appointment is available.
+
+Thank you!`;
+
+        const whatsappNumber = "27714961065";
+
+        const whatsappURL =
+            "https://wa.me/" + whatsappNumber +
+            "?text=" + encodeURIComponent(message);
+
+        window.open(whatsappURL, "_blank");
+
+    }
+);
+
+</script>
+
+</body>
+</html>
